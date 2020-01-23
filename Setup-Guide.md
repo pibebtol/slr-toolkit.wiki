@@ -1,4 +1,4 @@
-Setup guide for the SLR-Toolkit
+## Setup guide for the SLR-Toolkit
 
 1. Download [Oxygen 3a Modeling Tools](https://www.eclipse.org/downloads/packages/release/oxygen/3a/eclipse-modeling-tools) for your platform
 
