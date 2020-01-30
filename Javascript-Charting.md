@@ -6,7 +6,7 @@ A detailed information on the structure and data flow for the charts can be revi
 
 ### Information on BIRT Charting
 
-The _BIRT Charting_ is a Framework that is integrated into the eclipse ecosystem, however it is a little outdated and has some limitations in configuration.
+The _BIRT Charting_ is a Framework that is integrated into the eclipse ecosystem, however it is a little outdated and has limitations in configuration.
 It is not under active development, there are updates for major issues and errors but no major new features are added.
 The latest version was as part of a major release of eclipse that came out in [June 2018](https://projects.eclipse.org/projects/birt/releases/4.8.0).
 
